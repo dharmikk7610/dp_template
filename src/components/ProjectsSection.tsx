@@ -15,6 +15,31 @@ interface Project {
 
 const projects: Project[] = [
   {
+    title: 'InsightAI – EDA Platform',
+    description: 'AI-powered Exploratory Data Analysis platform that automates data cleaning, statistical analysis, missing value & outlier detection, feature engineering, and generates business insights with interactive visualizations, executive dashboards, and PDF reports.',
+    techStack: ['Python', 'AI/ML', 'Data Analysis', 'Visualization', 'PDF Generation'],
+    githubUrl: 'https://github.com/dharmikk7610/EDA-Analysis.git',
+    liveUrl: 'https://willowy-mooncake-567c89.netlify.app/',
+  },
+  {
+    title: 'GitHub Code Analyzer',
+    description: 'AI-powered GitHub Code Analyzer built to understand how AI applications interact with external systems. Uses Spring WebClient and the GitHub REST API, exploring manual integration before MCP adoption.',
+    techStack: ['Spring Boot', 'Spring AI', 'Spring WebClient', 'GitHub REST API', 'Java'],
+    githubUrl: 'https://github.com/dharmikk7610/GithubCodeAnalyzer-SpringAI.git',
+  },
+  {
+    title: 'MedicalLLM Chatbot',
+    description: 'Intelligent AI-powered Medical Chatbot leveraging LLMs, LangChain, and Pinecone for medical knowledge retrieval. Features conversational AI for symptom assistance and healthcare guidance, deployed on AWS.',
+    techStack: ['LLMs', 'LangChain', 'Pinecone', 'Flask', 'AWS'],
+    githubUrl: 'https://github.com/dharmikk7610/MedicalLLM.git',
+  },
+  {
+    title: 'AI Trip Planner',
+    description: 'AI-powered Trip Planner that generates personalized travel itineraries based on location, budget, duration, and preferences using multi-agent collaboration (Crew architecture) and local LLM capabilities via Ollama.',
+    techStack: ['Python', 'CrewAI', 'Ollama', 'LLM', 'Multi-Agent'],
+    githubUrl: 'https://github.com/dharmikk7610/Trip_planner.git',
+  },
+  {
     title: 'Hospital Management System',
     description: 'Role-based system for doctor, admin, and pharmacist with appointment scheduling, record management, and OTP email verification for patients.',
     techStack: ['Java Spring', 'Hibernate', 'REST API', 'MySQL'],
